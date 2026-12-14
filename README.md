@@ -14,13 +14,14 @@ NordicConvert is an all-in-one desktop application for converting images, music,
 - Modern interface with dark and light themes.
 - Built-in FFmpeg.
 
+
 ## Screenshots
 
 ### Image Converter
-![Image Converter](Screenshot%202026-12-14%2021-02-40.webp)
+<img src="Screenshot%202026-12-14%2021-02-40.png" width="100%">
 
 ### 3D Model Converter
-![3D Model Converter](Screenshot%202026-12-14%2021-04-23.webp)
+<img src="Screenshot%202026-12-14%2021-04-23.png" width="100%">
 
 ## Installation
 
