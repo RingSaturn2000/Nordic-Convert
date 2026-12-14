@@ -17,10 +17,10 @@ NordicConvert is an all-in-one desktop application for converting images, music,
 ## Screenshots
 
 ### Image Converter
-![Image Converter](screenshots/images.webp)
+![Image Converter](Screenshot%202026-12-14%2021-02-40.webp)
 
 ### 3D Model Converter
-![3D Model Converter](screenshots/3d-models.webp)
+![3D Model Converter](Screenshot%202026-12-14%2021-04-23.webp)
 
 ## Installation
 
