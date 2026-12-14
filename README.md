@@ -38,7 +38,7 @@ NordicConvert is an all-in-one desktop application for converting images, music,
 
 ### NordicConvert v1.0.0
 
-Get the latest version of NordicConvert, including the application and source code.
+Get the latest version of NordicConvert
 
 [**View all downloads and files →**](https://github.com/RingSaturn2000/Nordic-Convert/releases/latest)
 
