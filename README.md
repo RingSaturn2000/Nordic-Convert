@@ -1,161 +1,102 @@
 # NordicConvert
 
 <p align="center">
-  <strong>An all-in-one media conversion tool for Windows.</strong>
+  <strong>An offline all-in-one file converter for Windows.</strong>
   <br>
-  Convert images, audio, videos, 3D models and archives in one application.
+  Images, audio, video, 3D models and archives in one glass-style window.
 </p>
 
 <p align="center">
-  <a href="https://github.com/RingSaturn2000/Nordic-Convert/releases/latest">
-    <strong>Download Latest Version</strong>
-  </a>
+  <a href="https://github.com/RingSaturn2000/Nordic-Convert/releases/latest"><strong>Download Latest Version</strong></a>
   ·
-  <a href="https://github.com/RingSaturn2000/Nordic-Convert/releases">
-    All Releases
-  </a>
+  <a href="https://github.com/RingSaturn2000/Nordic-Convert/releases">All Releases</a>
   ·
-  <a href="https://github.com/RingSaturn2000/Nordic-Convert/issues">
-    Report a Problem
-  </a>
+  <a href="https://github.com/RingSaturn2000/Nordic-Convert/issues">Report a Problem</a>
 </p>
 
 ---
 
 ## About
 
-**NordicConvert** is a desktop application for Windows designed to make media conversion simple and convenient.
+**NordicConvert** converts your files locally on your computer, without uploading them anywhere. FFmpeg, 7-Zip and Assimp are built in.
 
-Convert images, music, videos, 3D models and archives using one application with a modern interface, built-in FFmpeg and useful customization options.
+> The interface is currently in Russian.
 
 ## Features
 
-- **Image Converter** — Convert images between popular formats, adjust resolution and compression quality.
-- **Music & Audio Converter** — Convert audio files with customizable bitrate, volume, playback speed and pitch.
-- **Video Converter** — Convert videos, adjust resolution and quality, and extract audio tracks.
-- **3D Model Converter** — Convert and preview 3D models using an interactive 3D viewer.
-- **Archive Converter** — Create and convert archives with adjustable compression settings.
-- **Modern Interface** — Dark and light themes with Russian and English language support.
-- **Built-in FFmpeg** — Integrated media processing engine.
+- **Glass-style interface** in a single window.
+- **Drag and drop** with batch conversion, per-file progress and a stop button.
+- **Built-in preview** for images, audio, video and 3D models.
+- **Images:** maximum side length and quality settings.
+- **Audio:** bitrate, volume, speed and pitch, with live preview of your changes.
+- **Video:** resolution and quality presets, audio extraction to MP3 or WAV.
+- **3D models:** interactive viewer with rotate, pan and zoom.
+- **Archives:** create, convert and extract, with compression levels and passwords for ZIP and 7Z.
 
 ## Supported Formats
 
-### Images
-
-| Format | Extension |
+| Type | Output formats |
 |---|---|
-| PNG | `.png` |
-| JPEG | `.jpg` |
-| WebP | `.webp` |
-| Bitmap | `.bmp` |
-| TIFF | `.tiff` |
-| GIF | `.gif` |
-| Icon | `.ico` |
+| Images | PNG, JPG, WEBP, AVIF, GIF, BMP, TIFF, ICO, TGA, PPM, QOI, JP2 |
+| Audio | MP3, WAV, OGG, FLAC, AAC, M4A, OPUS, WMA, AIFF, AC3 |
+| Video | MP4, MKV, AVI, MOV, WEBM, GIF, FLV, WMV, MPG, TS, M4V, OGV |
+| 3D models | GLB, GLTF, OBJ, STL, PLY, OFF |
+| Archives | ZIP, 7Z, TAR, TAR.GZ, TAR.BZ2, TAR.XZ, WIM |
 
-### Music & Audio
+- 3D input also includes FBX, 3DS, DAE and 3MF.
+- Conversion to OBJ, STL, PLY and OFF keeps geometry only (no materials or textures).
+- Archive extraction also supports RAR, ISO, CAB and other formats.
 
-MP3 · WAV · OGG · FLAC · AAC · M4A · OPUS
-
-### Video
-
-MP4 · MKV · AVI · MOV · WEBM · GIF
-
-Audio extraction: MP3 · WAV
-
-### 3D Models
-
-GLB · GLTF · OBJ · STL · PLY · OFF · 3MF
-
-### Archives
-
-ZIP · TAR.GZ · TAR.BZ2 · TAR.XZ
-
+<!-- Add new screenshots to a "screenshots" folder, then remove these comment marks.
 ## Screenshots
 
-### Image Converter
-
-![NordicConvert Image Converter](Screenshot%202026-12-14%2021-02-40.png)
-
-### 3D Model Converter
-
-![NordicConvert 3D Model Converter](Screenshot%202026-12-14%2021-04-23.png)
-
-## Download
-
-**Latest version: NordicConvert v1.0.0**
-
-The easiest way to get NordicConvert is to download the latest release.
-
-<p align="center">
-  <a href="https://github.com/RingSaturn2000/Nordic-Convert/releases/latest">
-    <strong>DOWNLOAD NORDICCONVERT</strong>
-  </a>
-</p>
-
-1. Open the [Latest Releases](https://github.com/RingSaturn2000/Nordic-Convert/releases/latest) page.
-2. Find `NordicConvert.zip` under Assets.
-3. Click the file to download it.
-
-You can also browse [all available releases](https://github.com/RingSaturn2000/Nordic-Convert/releases).
+![Image converter](screenshots/images.png)
+![3D model viewer](screenshots/3d.png)
+-->
 
 ## Installation
 
-1. Download `NordicConvert.zip` from the Releases page.
-2. Extract the ZIP archive.
-3. Move the application folder to your preferred location.
-4. Run `create_shortcut.bat` to create a desktop shortcut.
-5. Launch `NordicConvert.exe` or use the desktop shortcut.
+1. Open the [latest release](https://github.com/RingSaturn2000/Nordic-Convert/releases/latest).
+2. Download `NordicConvert.zip` under **Assets**.
+3. Extract the whole archive to any folder.
+4. Run `NordicConvert.exe`.
 
-**Important:** Keep the `_internal` folder next to `NordicConvert.exe`. It contains required application files.
+**Important:** keep all files and the `resources` folder next to `NordicConvert.exe`.
 
 ## System Requirements
 
-- Windows 10 or Windows 11
-- 64-bit operating system
+- Windows 10 or 11, 64-bit
 
-## Technologies
+## Built With
 
-- Python
-- FFmpeg
-- Trimesh
-- PyOpenGL
+Electron · JavaScript · FFmpeg · 7-Zip · Assimp
 
 ## Support & Feedback
 
-Found a bug or have an idea for improving NordicConvert?
-
-- [Report a bug](https://github.com/RingSaturn2000/Nordic-Convert/issues)
-- [Suggest a feature](https://github.com/RingSaturn2000/Nordic-Convert/issues)
-
-Please include a description of the problem and steps to reproduce it when reporting bugs.
+Found a bug or have an idea? [Open an issue](https://github.com/RingSaturn2000/Nordic-Convert/issues) and describe the steps to reproduce the problem.
 
 ---
 
 ## Русский
 
-**NordicConvert** — универсальный настольный конвертер для Windows 10 / 11.
+**NordicConvert** — офлайн-конвертер для Windows 10 / 11. Файлы обрабатываются на вашем компьютере и никуда не загружаются.
 
-Приложение позволяет работать с изображениями, аудио, видео, 3D-моделями и архивами в одном месте.
+### Возможности
 
-### Основные возможности
-
-- **Изображения:** PNG, JPG, WEBP, BMP, TIFF, GIF, ICO.
-- **Музыка и аудио:** MP3, WAV, OGG, FLAC, AAC, M4A, OPUS.
-- **Видео:** MP4, MKV, AVI, MOV, WEBM, GIF. Также доступно извлечение звука в MP3 и WAV.
-- **3D-модели:** GLB, GLTF, OBJ, STL, PLY, OFF, 3MF.
-- **Архивы:** ZIP, TAR.GZ, TAR.BZ2, TAR.XZ.
-
-Поддерживаются настройка качества и разрешения, управление параметрами аудио, предпросмотр 3D-моделей и настройка степени сжатия архивов.
+- Стеклянный интерфейс в одном окне.
+- Перетаскивание файлов, пакетная конвертация, прогресс и остановка.
+- Предпросмотр изображений, аудио, видео и 3D-моделей.
+- Настройка размера и качества, а для аудио — битрейта, громкости, скорости и тона.
+- Извлечение звука из видео в MP3 и WAV.
+- Создание, конвертация и распаковка архивов, пароли для ZIP и 7Z.
 
 ### Установка
 
 1. Скачайте `NordicConvert.zip` со страницы [релизов](https://github.com/RingSaturn2000/Nordic-Convert/releases/latest).
-2. Распакуйте архив.
-3. Переместите папку приложения в удобное место.
-4. Запустите `create_shortcut.bat` для создания ярлыка.
-5. Откройте `NordicConvert.exe` или используйте созданный ярлык.
+2. Распакуйте архив целиком в удобную папку.
+3. Запустите `NordicConvert.exe`.
 
-**Важно:** не удаляйте папку `_internal` — она необходима для работы приложения.
+**Важно:** не удаляйте папку `resources` и остальные файлы рядом с программой.
 
 ---
 
